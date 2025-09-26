@@ -1,0 +1,21 @@
+{
+  "name": "prisma-28167",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.6"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^6.16.2",
+    "@prisma/client": "^6.16.2",
+    "dotenv": "^17.2.2",
+    "prisma": "^6.16.2"
+  }
+}
